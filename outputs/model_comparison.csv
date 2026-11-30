@@ -1,0 +1,5 @@
+model,validation_MAPE_%,MAE,RMSE,MAPE_%,R2
+Seasonal naive (baseline),9.332,100130.12,111903.846,8.031,0.427
+Linear regression (trend + month),5.4,78893.149,98572.69,5.851,0.555
+Ridge autoregression (time series),5.115,63258.539,78292.935,4.924,0.72
+Random forest (lags),4.988,59404.194,71795.254,4.626,0.764
